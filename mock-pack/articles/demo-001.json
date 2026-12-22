@@ -1,0 +1,646 @@
+{
+  "id": "demo-001",
+  "source": {
+    "name": "示範資料（本專案自撰虛構內容，非真實新聞）",
+    "url": "",
+    "publishedAt": "2026-12-20"
+  },
+  "title": {
+    "ja": "図書館で電子書籍を借りる人が増えている",
+    "ruby": "{図書館|としょかん}で{電子書籍|でんししょせき}を{借|か}りる{人|ひと}が{増|ふ}えている",
+    "zhTW": "在圖書館借閱電子書的人正在增加"
+  },
+  "audio": {
+    "guideUrl": "audio/demo-001.mp3",
+    "durationSec": 0,
+    "voice": "",
+    "status": "pending"
+  },
+  "paragraphs": [
+    {
+      "index": 0,
+      "ja": "最近、図書館で電子書籍を借りる人が増えています。自宅のパソコンやスマートフォンで本を読むことができます。",
+      "furiganaSegments": [
+        {
+          "start": 0,
+          "end": 2,
+          "reading": "さいきん"
+        },
+        {
+          "start": 3,
+          "end": 6,
+          "reading": "としょかん"
+        },
+        {
+          "start": 7,
+          "end": 11,
+          "reading": "でんししょせき"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "reading": "か"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "reading": "ひと"
+        },
+        {
+          "start": 17,
+          "end": 18,
+          "reading": "ふ"
+        },
+        {
+          "start": 24,
+          "end": 26,
+          "reading": "じたく"
+        },
+        {
+          "start": 40,
+          "end": 41,
+          "reading": "ほん"
+        },
+        {
+          "start": 42,
+          "end": 43,
+          "reading": "よ"
+        }
+      ],
+      "sentences": [
+        {
+          "start": 0,
+          "end": 24,
+          "zhTW": "近來，在圖書館借閱電子書的人越來越多。"
+        },
+        {
+          "start": 24,
+          "end": 52,
+          "zhTW": "在自己家中，就能用電腦或智慧型手機閱讀書籍。"
+        }
+      ],
+      "translationZhTW": "近來，在圖書館借閱電子書的人越來越多。在自己家中，就能用電腦或智慧型手機閱讀書籍。"
+    },
+    {
+      "index": 1,
+      "ja": "返却の手続きは必要ありません。期限が来ると、自動的に読めなくなります。",
+      "furiganaSegments": [
+        {
+          "start": 0,
+          "end": 2,
+          "reading": "へんきゃく"
+        },
+        {
+          "start": 3,
+          "end": 5,
+          "reading": "てつづ"
+        },
+        {
+          "start": 7,
+          "end": 9,
+          "reading": "ひつよう"
+        },
+        {
+          "start": 15,
+          "end": 17,
+          "reading": "きげん"
+        },
+        {
+          "start": 18,
+          "end": 19,
+          "reading": "く"
+        },
+        {
+          "start": 22,
+          "end": 25,
+          "reading": "じどうてき"
+        },
+        {
+          "start": 26,
+          "end": 27,
+          "reading": "よ"
+        }
+      ],
+      "sentences": [
+        {
+          "start": 0,
+          "end": 15,
+          "zhTW": "不需要辦理歸還手續。"
+        },
+        {
+          "start": 15,
+          "end": 35,
+          "zhTW": "一到期限，就會自動變得無法閱讀。"
+        }
+      ],
+      "translationZhTW": "不需要辦理歸還手續。一到期限，就會自動變得無法閱讀。"
+    },
+    {
+      "index": 2,
+      "ja": "一方で、紙の本を好む人も多くいます。多くの利用者は、紙と電子書籍を使い分けているそうです。",
+      "furiganaSegments": [
+        {
+          "start": 0,
+          "end": 2,
+          "reading": "いっぽう"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "reading": "かみ"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "reading": "ほん"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "reading": "この"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "reading": "ひと"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "reading": "おお"
+        },
+        {
+          "start": 18,
+          "end": 19,
+          "reading": "おお"
+        },
+        {
+          "start": 21,
+          "end": 24,
+          "reading": "りようしゃ"
+        },
+        {
+          "start": 26,
+          "end": 27,
+          "reading": "かみ"
+        },
+        {
+          "start": 28,
+          "end": 32,
+          "reading": "でんししょせき"
+        },
+        {
+          "start": 33,
+          "end": 34,
+          "reading": "つか"
+        },
+        {
+          "start": 35,
+          "end": 36,
+          "reading": "わ"
+        }
+      ],
+      "sentences": [
+        {
+          "start": 0,
+          "end": 18,
+          "zhTW": "另一方面，也有許多人喜愛紙本書籍。"
+        },
+        {
+          "start": 18,
+          "end": 45,
+          "zhTW": "據說許多使用者會分別運用紙本與電子書。"
+        }
+      ],
+      "translationZhTW": "另一方面，也有許多人喜愛紙本書籍。據說許多使用者會分別運用紙本與電子書。"
+    }
+  ],
+  "vocabHighlights": [
+    {
+      "term": "本",
+      "lemma": "本",
+      "reading": "ほん",
+      "jlpt": "N5",
+      "colorToken": "jlpt-n5",
+      "paragraphIndex": 0,
+      "startOffset": 40,
+      "endOffset": 41,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞",
+          "meaning": "書；書本",
+          "examples": [
+            {
+              "ja": "毎日本を読みます。",
+              "zh": "我每天讀書。"
+            }
+          ],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞",
+          "definitionJa": "文字や絵を印刷して綴じたもの。",
+          "examplesJa": [
+            "この本は面白い。"
+          ],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "読む",
+      "lemma": "読む",
+      "reading": "よむ",
+      "jlpt": "N5",
+      "colorToken": "jlpt-n5",
+      "paragraphIndex": 0,
+      "startOffset": 42,
+      "endOffset": 44,
+      "dictionary": {
+        "zhTW": {
+          "pos": "五段動詞",
+          "meaning": "讀；閱讀",
+          "examples": [
+            {
+              "ja": "新聞を読みます。",
+              "zh": "我讀報紙。"
+            }
+          ],
+          "conjugations": {
+            "辭書形": "読む",
+            "ます形": "読みます",
+            "ない形": "読まない",
+            "て形": "読んで",
+            "た形": "読んだ",
+            "ば形": "読めば",
+            "可能形": "読める",
+            "受身形": "読まれる",
+            "使役形": "読ませる",
+            "意志形": "読もう"
+          }
+        },
+        "ja": {
+          "pos": "五段動詞",
+          "definitionJa": "文字を見て、意味を理解する。",
+          "examplesJa": [
+            "小説を読む。"
+          ],
+          "conjugations": {
+            "辭書形": "読む",
+            "ます形": "読みます",
+            "ない形": "読まない",
+            "て形": "読んで",
+            "た形": "読んだ",
+            "ば形": "読めば",
+            "可能形": "読める",
+            "受身形": "読まれる",
+            "使役形": "読ませる",
+            "意志形": "読もう"
+          }
+        }
+      }
+    },
+    {
+      "term": "借りる",
+      "lemma": "借りる",
+      "reading": "かりる",
+      "jlpt": "N4",
+      "colorToken": "jlpt-n4",
+      "paragraphIndex": 0,
+      "startOffset": 12,
+      "endOffset": 15,
+      "dictionary": {
+        "zhTW": {
+          "pos": "一段動詞",
+          "meaning": "借（入）",
+          "examples": [
+            {
+              "ja": "友達に本を借りました。",
+              "zh": "我向朋友借了書。"
+            }
+          ],
+          "conjugations": {
+            "辭書形": "借りる",
+            "ます形": "借ります",
+            "ない形": "借りない",
+            "て形": "借りて",
+            "た形": "借りた",
+            "ば形": "借りれば",
+            "可能形": "借りられる",
+            "受身形": "借りられる",
+            "使役形": "借りさせる",
+            "意志形": "借りよう"
+          }
+        },
+        "ja": {
+          "pos": "一段動詞",
+          "definitionJa": "後で返す約束で、他人の物を使う。",
+          "examplesJa": [
+            "図書館で本を借りる。"
+          ],
+          "conjugations": {
+            "辭書形": "借りる",
+            "ます形": "借ります",
+            "ない形": "借りない",
+            "て形": "借りて",
+            "た形": "借りた",
+            "ば形": "借りれば",
+            "可能形": "借りられる",
+            "受身形": "借りられる",
+            "使役形": "借りさせる",
+            "意志形": "借りよう"
+          }
+        }
+      }
+    },
+    {
+      "term": "増えています",
+      "lemma": "増える",
+      "reading": "ふえる",
+      "jlpt": "N4",
+      "colorToken": "jlpt-n4",
+      "paragraphIndex": 0,
+      "startOffset": 17,
+      "endOffset": 23,
+      "dictionary": {
+        "zhTW": {
+          "pos": "一段動詞",
+          "meaning": "增加",
+          "examples": [
+            {
+              "ja": "観光客が増えています。",
+              "zh": "觀光客正在增加。"
+            }
+          ],
+          "conjugations": {
+            "辭書形": "増える",
+            "ます形": "増えます",
+            "ない形": "増えない",
+            "て形": "増えて",
+            "た形": "増えた",
+            "ば形": "増えれば",
+            "可能形": "増えられる",
+            "受身形": "増えられる",
+            "使役形": "増えさせる",
+            "意志形": "増えよう"
+          }
+        },
+        "ja": {
+          "pos": "一段動詞",
+          "definitionJa": "数や量が多くなる。",
+          "examplesJa": [
+            "人口が増える。"
+          ],
+          "conjugations": {
+            "辭書形": "増える",
+            "ます形": "増えます",
+            "ない形": "増えない",
+            "て形": "増えて",
+            "た形": "増えた",
+            "ば形": "増えれば",
+            "可能形": "増えられる",
+            "受身形": "増えられる",
+            "使役形": "増えさせる",
+            "意志形": "増えよう"
+          }
+        }
+      }
+    },
+    {
+      "term": "手続き",
+      "lemma": "手続き",
+      "reading": "てつづき",
+      "jlpt": "N3",
+      "colorToken": "jlpt-n3",
+      "paragraphIndex": 1,
+      "startOffset": 3,
+      "endOffset": 6,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞／可接する",
+          "meaning": "手續",
+          "examples": [
+            {
+              "ja": "手続きに時間がかかります。",
+              "zh": "手續需要花時間。"
+            }
+          ],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞／可接する",
+          "definitionJa": "物事を行うために必要な決まった順序。",
+          "examplesJa": [
+            "入学の手続きをする。"
+          ],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "期限",
+      "lemma": "期限",
+      "reading": "きげん",
+      "jlpt": "N2",
+      "colorToken": "jlpt-n2",
+      "paragraphIndex": 1,
+      "startOffset": 15,
+      "endOffset": 17,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞",
+          "meaning": "期限",
+          "examples": [
+            {
+              "ja": "期限までに出してください。",
+              "zh": "請在期限前提出。"
+            }
+          ],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞",
+          "definitionJa": "あらかじめ決められた時間の終わり。",
+          "examplesJa": [
+            "提出の期限が過ぎた。"
+          ],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "自動的",
+      "lemma": "自動的",
+      "reading": "じどうてき",
+      "jlpt": "N2",
+      "colorToken": "jlpt-n2",
+      "paragraphIndex": 1,
+      "startOffset": 22,
+      "endOffset": 25,
+      "dictionary": {
+        "zhTW": {
+          "pos": "な形容詞",
+          "meaning": "自動的",
+          "examples": [
+            {
+              "ja": "電気が自動的に消えます。",
+              "zh": "電燈會自動熄滅。"
+            }
+          ],
+          "conjugations": {
+            "辭書形": "自動的",
+            "名詞修飾": "自動的な",
+            "否定": "自動的ではない",
+            "過去": "自動的だった",
+            "て形": "自動的で",
+            "副詞形": "自動的に"
+          }
+        },
+        "ja": {
+          "pos": "な形容詞",
+          "definitionJa": "人が操作しなくても、ひとりでに動くさま。",
+          "examplesJa": [
+            "自動的に更新される。"
+          ],
+          "conjugations": {
+            "辭書形": "自動的",
+            "名詞修飾": "自動的な",
+            "否定": "自動的ではない",
+            "過去": "自動的だった",
+            "て形": "自動的で",
+            "副詞形": "自動的に"
+          }
+        }
+      }
+    },
+    {
+      "term": "返却",
+      "lemma": "返却",
+      "reading": "へんきゃく",
+      "jlpt": "N1",
+      "colorToken": "jlpt-n1",
+      "paragraphIndex": 1,
+      "startOffset": 0,
+      "endOffset": 2,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞／可接する",
+          "meaning": "歸還；退還",
+          "examples": [
+            {
+              "ja": "本の返却期限は来週です。",
+              "zh": "書的歸還期限是下週。"
+            }
+          ],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞／可接する",
+          "definitionJa": "借りた物を持ち主に返すこと。",
+          "examplesJa": [
+            "借りた資料を返却する。"
+          ],
+          "conjugations": {}
+        }
+      }
+    }
+  ],
+  "grammarNotes": [
+    {
+      "id": "te-iru",
+      "pattern": "〜ている",
+      "jlpt": "N5",
+      "connection": "動詞て形＋いる",
+      "zhTW": "表示動作正在進行，或結果／狀態持續。",
+      "ja": "動作の継続や状態の継続を表す。",
+      "example": {
+        "ja": "本を読んでいます。",
+        "zh": "我正在讀書。"
+      },
+      "paragraphIndex": 0,
+      "startOffset": 19,
+      "endOffset": 23,
+      "matchedText": "ています"
+    },
+    {
+      "id": "koto-ga-dekiru",
+      "pattern": "〜ことができる",
+      "jlpt": "N4",
+      "connection": "動詞辭書形＋ことができる",
+      "zhTW": "表示「能夠～」，說明能力或可能性。",
+      "ja": "「〜することが可能だ」という意味を表す。",
+      "example": {
+        "ja": "日本語で話すことができます。",
+        "zh": "我能用日語說話。"
+      },
+      "paragraphIndex": 0,
+      "startOffset": 44,
+      "endOffset": 51,
+      "matchedText": "ことができます"
+    },
+    {
+      "id": "naku-naru",
+      "pattern": "〜なくなる",
+      "jlpt": "N3",
+      "connection": "動詞ない形（去い）＋くなる",
+      "zhTW": "表示原本能做的事變得不能做，「變得不～」。",
+      "ja": "以前はできたことができない状態に変わる。",
+      "example": {
+        "ja": "字が小さくて読めなくなった。",
+        "zh": "字太小而變得看不清楚了。"
+      },
+      "paragraphIndex": 1,
+      "startOffset": 28,
+      "endOffset": 34,
+      "matchedText": "なくなります"
+    },
+    {
+      "id": "ippou-de",
+      "pattern": "一方で",
+      "jlpt": "N2",
+      "connection": "文頭／普通形＋一方で",
+      "zhTW": "表示對比的另一面，「另一方面」。",
+      "ja": "別の面では、という意味。",
+      "example": {
+        "ja": "便利な一方で、危険もある。",
+        "zh": "便利的另一方面也有危險。"
+      },
+      "paragraphIndex": 2,
+      "startOffset": 0,
+      "endOffset": 3,
+      "matchedText": "一方で"
+    },
+    {
+      "id": "souda-hearsay",
+      "pattern": "〜そうだ（傳聞）",
+      "jlpt": "N3",
+      "connection": "普通形＋そうだ",
+      "zhTW": "表示轉述從別處聽來的消息，「聽說～、據說～」。",
+      "ja": "他から聞いたことを伝える。",
+      "example": {
+        "ja": "明日は雨が降るそうです。",
+        "zh": "聽說明天會下雨。"
+      },
+      "paragraphIndex": 2,
+      "startOffset": 39,
+      "endOffset": 44,
+      "matchedText": "るそうです"
+    }
+  ],
+  "summary": {
+    "zhTW": [
+      "圖書館的電子書借閱者增加，可在家用電腦或手機閱讀。",
+      "電子書到期會自動無法閱讀，不必辦理歸還手續。",
+      "仍有許多人偏愛紙本，多數使用者會兩者並用。"
+    ],
+    "ja": [
+      "図書館の電子書籍の利用者が増えている。",
+      "期限が来ると自動的に読めなくなり、返却の手続きは要らない。",
+      "紙の本を好む人も多く、両方を使い分ける人が多い。"
+    ]
+  },
+  "translation": {
+    "fullZhTW": "近來，在圖書館借閱電子書的人越來越多。在自己家中，就能用電腦或智慧型手機閱讀書籍。\n不需要辦理歸還手續。一到期限，就會自動變得無法閱讀。\n另一方面，也有許多人喜愛紙本書籍。據說許多使用者會分別運用紙本與電子書。",
+    "allowSelectionTranslate": true
+  }
+}

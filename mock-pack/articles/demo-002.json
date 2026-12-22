@@ -1,0 +1,681 @@
+{
+  "id": "demo-002",
+  "source": {
+    "name": "示範資料（本專案自撰虛構內容，非真實新聞）",
+    "url": "",
+    "publishedAt": "2026-12-20"
+  },
+  "title": {
+    "ja": "人工知能を活用した気象予測の研究が進んでいる",
+    "ruby": "{人工知能|じんこうちのう}を{活用|かつよう}した{気象|きしょう}{予測|よそく}の{研究|けんきゅう}が{進|すす}んでいる",
+    "zhTW": "運用人工智慧的氣象預測研究持續進展"
+  },
+  "audio": {
+    "guideUrl": "audio/demo-002.mp3",
+    "durationSec": 0,
+    "voice": "",
+    "status": "pending"
+  },
+  "paragraphs": [
+    {
+      "index": 0,
+      "ja": "近年、人工知能を活用した気象予測の研究が進んでいる。従来の手法に比べて、計算時間を大幅に短縮できる可能性がある。",
+      "furiganaSegments": [
+        {
+          "start": 0,
+          "end": 2,
+          "reading": "きんねん"
+        },
+        {
+          "start": 3,
+          "end": 7,
+          "reading": "じんこうちのう"
+        },
+        {
+          "start": 8,
+          "end": 10,
+          "reading": "かつよう"
+        },
+        {
+          "start": 12,
+          "end": 14,
+          "reading": "きしょう"
+        },
+        {
+          "start": 14,
+          "end": 16,
+          "reading": "よそく"
+        },
+        {
+          "start": 17,
+          "end": 19,
+          "reading": "けんきゅう"
+        },
+        {
+          "start": 20,
+          "end": 21,
+          "reading": "すす"
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "reading": "じゅうらい"
+        },
+        {
+          "start": 29,
+          "end": 31,
+          "reading": "しゅほう"
+        },
+        {
+          "start": 32,
+          "end": 33,
+          "reading": "くら"
+        },
+        {
+          "start": 36,
+          "end": 38,
+          "reading": "けいさん"
+        },
+        {
+          "start": 38,
+          "end": 40,
+          "reading": "じかん"
+        },
+        {
+          "start": 41,
+          "end": 43,
+          "reading": "おおはば"
+        },
+        {
+          "start": 44,
+          "end": 46,
+          "reading": "たんしゅく"
+        },
+        {
+          "start": 49,
+          "end": 52,
+          "reading": "かのうせい"
+        }
+      ],
+      "sentences": [
+        {
+          "start": 0,
+          "end": 26,
+          "zhTW": "近年來，運用人工智慧的氣象預測研究正持續進展。"
+        },
+        {
+          "start": 26,
+          "end": 56,
+          "zhTW": "與以往的方法相比，有可能大幅縮短計算時間。"
+        }
+      ],
+      "translationZhTW": "近年來，運用人工智慧的氣象預測研究正持續進展。與以往的方法相比，有可能大幅縮短計算時間。"
+    },
+    {
+      "index": 1,
+      "ja": "一方で、予測の根拠が分かりにくいという課題も指摘されている。研究者の間では、人間の専門家と協力しながら精度を高めていく必要があるという意見が多い。",
+      "furiganaSegments": [
+        {
+          "start": 0,
+          "end": 2,
+          "reading": "いっぽう"
+        },
+        {
+          "start": 4,
+          "end": 6,
+          "reading": "よそく"
+        },
+        {
+          "start": 7,
+          "end": 9,
+          "reading": "こんきょ"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "reading": "わ"
+        },
+        {
+          "start": 19,
+          "end": 21,
+          "reading": "かだい"
+        },
+        {
+          "start": 22,
+          "end": 24,
+          "reading": "してき"
+        },
+        {
+          "start": 30,
+          "end": 33,
+          "reading": "けんきゅうしゃ"
+        },
+        {
+          "start": 34,
+          "end": 35,
+          "reading": "あいだ"
+        },
+        {
+          "start": 38,
+          "end": 40,
+          "reading": "にんげん"
+        },
+        {
+          "start": 41,
+          "end": 44,
+          "reading": "せんもんか"
+        },
+        {
+          "start": 45,
+          "end": 47,
+          "reading": "きょうりょく"
+        },
+        {
+          "start": 51,
+          "end": 53,
+          "reading": "せいど"
+        },
+        {
+          "start": 54,
+          "end": 55,
+          "reading": "たか"
+        },
+        {
+          "start": 59,
+          "end": 61,
+          "reading": "ひつよう"
+        },
+        {
+          "start": 67,
+          "end": 69,
+          "reading": "いけん"
+        },
+        {
+          "start": 70,
+          "end": 71,
+          "reading": "おお"
+        }
+      ],
+      "sentences": [
+        {
+          "start": 0,
+          "end": 30,
+          "zhTW": "另一方面，也有人指出預測的依據不易理解這個課題。"
+        },
+        {
+          "start": 30,
+          "end": 73,
+          "zhTW": "研究者之間，許多人認為有必要一邊與人類專家合作，一邊持續提高精確度。"
+        }
+      ],
+      "translationZhTW": "另一方面，也有人指出預測的依據不易理解這個課題。研究者之間，許多人認為有必要一邊與人類專家合作，一邊持續提高精確度。"
+    },
+    {
+      "index": 2,
+      "ja": "今後は、災害への備えにも役立てられることが期待されている。",
+      "furiganaSegments": [
+        {
+          "start": 0,
+          "end": 2,
+          "reading": "こんご"
+        },
+        {
+          "start": 4,
+          "end": 6,
+          "reading": "さいがい"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "reading": "そな"
+        },
+        {
+          "start": 12,
+          "end": 14,
+          "reading": "やくだ"
+        },
+        {
+          "start": 21,
+          "end": 23,
+          "reading": "きたい"
+        }
+      ],
+      "sentences": [
+        {
+          "start": 0,
+          "end": 29,
+          "zhTW": "今後也被期待能運用於防災準備。"
+        }
+      ],
+      "translationZhTW": "今後也被期待能運用於防災準備。"
+    }
+  ],
+  "vocabHighlights": [
+    {
+      "term": "時間",
+      "lemma": "時間",
+      "reading": "じかん",
+      "jlpt": "N5",
+      "colorToken": "jlpt-n5",
+      "paragraphIndex": 0,
+      "startOffset": 38,
+      "endOffset": 40,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞",
+          "meaning": "時間",
+          "examples": [
+            {
+              "ja": "時間がありません。",
+              "zh": "沒有時間。"
+            }
+          ],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞",
+          "definitionJa": "時の長さ。",
+          "examplesJa": [
+            "待ち時間が長い。"
+          ],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "研究",
+      "lemma": "研究",
+      "reading": "けんきゅう",
+      "jlpt": "N4",
+      "colorToken": "jlpt-n4",
+      "paragraphIndex": 0,
+      "startOffset": 17,
+      "endOffset": 19,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞／可接する",
+          "meaning": "研究",
+          "examples": [
+            {
+              "ja": "環境問題を研究しています。",
+              "zh": "我在研究環境問題。"
+            }
+          ],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞／可接する",
+          "definitionJa": "物事を深く調べて明らかにすること。",
+          "examplesJa": [
+            "大学で研究を続ける。"
+          ],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "協力",
+      "lemma": "協力",
+      "reading": "きょうりょく",
+      "jlpt": "N3",
+      "colorToken": "jlpt-n3",
+      "paragraphIndex": 1,
+      "startOffset": 45,
+      "endOffset": 47,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞／可接する",
+          "meaning": "合作；協力",
+          "examples": [
+            {
+              "ja": "みんなで協力しましょう。",
+              "zh": "大家一起合作吧。"
+            }
+          ],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞／可接する",
+          "definitionJa": "力を合わせて物事を行うこと。",
+          "examplesJa": [
+            "地域と協力して進める。"
+          ],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "課題",
+      "lemma": "課題",
+      "reading": "かだい",
+      "jlpt": "N2",
+      "colorToken": "jlpt-n2",
+      "paragraphIndex": 1,
+      "startOffset": 19,
+      "endOffset": 21,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞",
+          "meaning": "課題；待解決的問題",
+          "examples": [
+            {
+              "ja": "今後の課題が見えてきた。",
+              "zh": "看出了今後的課題。"
+            }
+          ],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞",
+          "definitionJa": "解決しなければならない問題。",
+          "examplesJa": [
+            "環境保護は大きな課題だ。"
+          ],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "指摘",
+      "lemma": "指摘",
+      "reading": "してき",
+      "jlpt": "N2",
+      "colorToken": "jlpt-n2",
+      "paragraphIndex": 1,
+      "startOffset": 22,
+      "endOffset": 24,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞／可接する",
+          "meaning": "指出；指摘",
+          "examples": [
+            {
+              "ja": "間違いを指摘される。",
+              "zh": "被指出錯誤。"
+            }
+          ],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞／可接する",
+          "definitionJa": "大切な点を取り上げて示すこと。",
+          "examplesJa": [
+            "問題点を指摘する。"
+          ],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "従来",
+      "lemma": "従来",
+      "reading": "じゅうらい",
+      "jlpt": "N1",
+      "colorToken": "jlpt-n1",
+      "paragraphIndex": 0,
+      "startOffset": 26,
+      "endOffset": 28,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞",
+          "meaning": "以往；向來",
+          "examples": [
+            {
+              "ja": "従来の方法を見直す。",
+              "zh": "重新檢討以往的方法。"
+            }
+          ],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞",
+          "definitionJa": "以前から今まで。",
+          "examplesJa": [
+            "従来より性能が上がった。"
+          ],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "根拠",
+      "lemma": "根拠",
+      "reading": "こんきょ",
+      "jlpt": "N1",
+      "colorToken": "jlpt-n1",
+      "paragraphIndex": 1,
+      "startOffset": 7,
+      "endOffset": 9,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞",
+          "meaning": "根據；依據",
+          "examples": [
+            {
+              "ja": "根拠のないうわさ。",
+              "zh": "沒有根據的傳聞。"
+            }
+          ],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞",
+          "definitionJa": "考えや判断のよりどころ。",
+          "examplesJa": [
+            "判断の根拠を示す。"
+          ],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "精度",
+      "lemma": "精度",
+      "reading": "せいど",
+      "jlpt": "N1",
+      "colorToken": "jlpt-n1",
+      "paragraphIndex": 1,
+      "startOffset": 51,
+      "endOffset": 53,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞",
+          "meaning": "精確度",
+          "examples": [
+            {
+              "ja": "予測の精度が上がった。",
+              "zh": "預測的精確度提高了。"
+            }
+          ],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞",
+          "definitionJa": "正確さの度合い。",
+          "examplesJa": [
+            "精度の高い機械。"
+          ],
+          "conjugations": {}
+        }
+      }
+    }
+  ],
+  "grammarNotes": [
+    {
+      "id": "te-iru",
+      "pattern": "〜ている",
+      "jlpt": "N5",
+      "connection": "動詞て形＋いる",
+      "zhTW": "表示動作正在進行，或結果／狀態持續。",
+      "ja": "動作の継続や状態の継続を表す。",
+      "example": {
+        "ja": "本を読んでいます。",
+        "zh": "我正在讀書。"
+      },
+      "paragraphIndex": 0,
+      "startOffset": 22,
+      "endOffset": 25,
+      "matchedText": "でいる"
+    },
+    {
+      "id": "ni-kurabete",
+      "pattern": "〜に比べて",
+      "jlpt": "N3",
+      "connection": "名詞＋に比べて",
+      "zhTW": "表示「與～相比」。",
+      "ja": "〜と比較して、という意味。",
+      "example": {
+        "ja": "去年に比べて暖かいです。",
+        "zh": "比起去年來得暖和。"
+      },
+      "paragraphIndex": 0,
+      "startOffset": 31,
+      "endOffset": 35,
+      "matchedText": "に比べて"
+    },
+    {
+      "id": "n1-156",
+      "pattern": "〜可能性がある",
+      "jlpt": "N1",
+      "connection": "普通形＋可能性がある",
+      "zhTW": "有……的可能性。中性、客觀的說法。",
+      "ja": "日本語の説明は未収録です。",
+      "example": {
+        "ja": "その情報は古い可能性がある。",
+        "zh": "那項資訊有可能是舊的。"
+      },
+      "paragraphIndex": 0,
+      "startOffset": 49,
+      "endOffset": 55,
+      "matchedText": "可能性がある"
+    },
+    {
+      "id": "ippou-de",
+      "pattern": "一方で",
+      "jlpt": "N2",
+      "connection": "文頭／普通形＋一方で",
+      "zhTW": "表示對比的另一面，「另一方面」。",
+      "ja": "別の面では、という意味。",
+      "example": {
+        "ja": "便利な一方で、危険もある。",
+        "zh": "便利的另一方面也有危險。"
+      },
+      "paragraphIndex": 1,
+      "startOffset": 0,
+      "endOffset": 3,
+      "matchedText": "一方で"
+    },
+    {
+      "id": "nikui",
+      "pattern": "〜にくい",
+      "jlpt": "N3",
+      "connection": "動詞ます形（去ます）＋にくい",
+      "zhTW": "表示做某事有困難，「不容易～、難以～」。",
+      "ja": "〜するのが難しいことを表す。",
+      "example": {
+        "ja": "この字は読みにくいです。",
+        "zh": "這個字不容易讀。"
+      },
+      "paragraphIndex": 1,
+      "startOffset": 13,
+      "endOffset": 16,
+      "matchedText": "にくい"
+    },
+    {
+      "id": "to-iu",
+      "pattern": "〜という",
+      "jlpt": "N3",
+      "connection": "普通形／名詞＋という＋名詞",
+      "zhTW": "用來說明名詞的內容，「～這樣的…」。",
+      "ja": "後ろの名詞の内容を説明する。",
+      "example": {
+        "ja": "雨が降るという予報です。",
+        "zh": "預報說會下雨。"
+      },
+      "paragraphIndex": 1,
+      "startOffset": 16,
+      "endOffset": 19,
+      "matchedText": "という"
+    },
+    {
+      "id": "sareteiru",
+      "pattern": "〜（さ）れている",
+      "jlpt": "N3",
+      "connection": "サ變名詞＋されている",
+      "zhTW": "被動進行／狀態，客觀描述「被～、受到～」。",
+      "ja": "受身の状態が続いていることを表す。",
+      "example": {
+        "ja": "多くの人に期待されている。",
+        "zh": "受到許多人期待。"
+      },
+      "paragraphIndex": 1,
+      "startOffset": 24,
+      "endOffset": 29,
+      "matchedText": "されている"
+    },
+    {
+      "id": "nagara",
+      "pattern": "〜ながら",
+      "jlpt": "N4",
+      "connection": "動詞ます形（去ます）＋ながら",
+      "zhTW": "表示同時進行兩個動作，「一邊…一邊…」。",
+      "ja": "二つの動作を同時に行うことを表す。",
+      "example": {
+        "ja": "音楽を聞きながら勉強します。",
+        "zh": "一邊聽音樂一邊讀書。"
+      },
+      "paragraphIndex": 1,
+      "startOffset": 48,
+      "endOffset": 51,
+      "matchedText": "ながら"
+    },
+    {
+      "id": "te-iku",
+      "pattern": "〜ていく",
+      "jlpt": "N3",
+      "connection": "動詞て形＋いく",
+      "zhTW": "表示變化或動作從現在往未來持續下去。",
+      "ja": "変化や動作が今から先へ続くことを表す。",
+      "example": {
+        "ja": "これから技術は進んでいくでしょう。",
+        "zh": "今後技術會持續進步吧。"
+      },
+      "paragraphIndex": 1,
+      "startOffset": 56,
+      "endOffset": 59,
+      "matchedText": "ていく"
+    },
+    {
+      "id": "hitsuyou-ga-aru",
+      "pattern": "〜必要がある",
+      "jlpt": "N3",
+      "connection": "動詞辭書形／名詞の＋必要がある",
+      "zhTW": "表示「有～的必要」，必須做某事。",
+      "ja": "〜しなければならないことを表す。",
+      "example": {
+        "ja": "早く連絡する必要があります。",
+        "zh": "有必要盡快聯絡。"
+      },
+      "paragraphIndex": 1,
+      "startOffset": 59,
+      "endOffset": 64,
+      "matchedText": "必要がある"
+    }
+  ],
+  "summary": {
+    "zhTW": [
+      "運用人工智慧的氣象預測研究正在進展，可望大幅縮短計算時間。",
+      "預測依據不易理解是目前被指出的課題。",
+      "研究者認為需與專家合作提高精確度，並期待用於防災。"
+    ],
+    "ja": [
+      "人工知能を使った気象予測の研究が進み、計算時間の短縮が期待される。",
+      "予測の根拠が分かりにくいことが課題として指摘されている。",
+      "専門家との協力で精度を高め、災害への備えにも役立てたい。"
+    ]
+  },
+  "translation": {
+    "fullZhTW": "近年來，運用人工智慧的氣象預測研究正持續進展。與以往的方法相比，有可能大幅縮短計算時間。\n另一方面，也有人指出預測的依據不易理解這個課題。研究者之間，許多人認為有必要一邊與人類專家合作，一邊持續提高精確度。\n今後也被期待能運用於防災準備。",
+    "allowSelectionTranslate": true
+  }
+}

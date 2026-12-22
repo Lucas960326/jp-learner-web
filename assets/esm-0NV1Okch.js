@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./web-D0UiqJxs.js","./index-BMZnaZx0.js","./index-BhbBxulV.css"])))=>i.map(i=>d[i]);
+import{r,_ as t}from"./index-BMZnaZx0.js";var o;(function(e){e[e.Flush=0]="Flush",e[e.Add=1]="Add"})(o||(o={}));const _=r("TextToSpeech",{web:()=>t(()=>import("./web-D0UiqJxs.js"),__vite__mapDeps([0,1,2]),import.meta.url).then(e=>new e.TextToSpeechWeb)});export{o as QueueStrategy,_ as TextToSpeech};

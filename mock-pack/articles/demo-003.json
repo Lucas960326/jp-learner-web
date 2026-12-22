@@ -1,0 +1,353 @@
+{
+  "id": "demo-003",
+  "source": {
+    "name": "示範資料（本專案自撰虛構內容，非真實新聞）",
+    "url": "",
+    "publishedAt": "2026-12-20"
+  },
+  "title": {
+    "ja": "図書館で朗読イベントが開かれる",
+    "ruby": "{図書館|としょかん}で{朗読|ろうどく}イベントが{開|ひら}かれる",
+    "zhTW": "圖書館將舉辦朗讀活動"
+  },
+  "audio": {
+    "guideUrl": "audio/demo-003.mp3",
+    "durationSec": 8.9,
+    "voice": "VOICEVOX:テスト音（モック・非人声）",
+    "status": "ready",
+    "textSha256": "378d2cee4a8e81818cfb7b0d43e94607623013256900203dca85fd00f1cf8d5d",
+    "params": {
+      "speakerId": 0,
+      "speedScale": 0.95,
+      "intonationScale": 0.9
+    },
+    "timings": [
+      {
+        "paragraphIndex": 0,
+        "startOffset": 0,
+        "endOffset": 3,
+        "startMs": 0,
+        "endMs": 621
+      },
+      {
+        "paragraphIndex": 0,
+        "startOffset": 3,
+        "endOffset": 22,
+        "startMs": 621,
+        "endMs": 3158
+      },
+      {
+        "paragraphIndex": 0,
+        "startOffset": 22,
+        "endOffset": 32,
+        "startMs": 3158,
+        "endMs": 4558
+      },
+      {
+        "paragraphIndex": 0,
+        "startOffset": 32,
+        "endOffset": 42,
+        "startMs": 4558,
+        "endMs": 5801
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 0,
+        "endOffset": 9,
+        "startMs": 5801,
+        "endMs": 7180
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 9,
+        "endOffset": 22,
+        "startMs": 7180,
+        "endMs": 8801
+      }
+    ],
+    "timingsSource": "voicevox-audio_query",
+    "testAudio": true
+  },
+  "paragraphs": [
+    {
+      "index": 0,
+      "ja": "今週、町の図書館で朗読イベントが開かれます。子どもから大人まで、誰でも参加できます。",
+      "furiganaSegments": [
+        {
+          "start": 0,
+          "end": 2,
+          "reading": "こんしゅう"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "reading": "まち"
+        },
+        {
+          "start": 5,
+          "end": 8,
+          "reading": "としょかん"
+        },
+        {
+          "start": 9,
+          "end": 11,
+          "reading": "ろうどく"
+        },
+        {
+          "start": 16,
+          "end": 17,
+          "reading": "ひら"
+        },
+        {
+          "start": 22,
+          "end": 23,
+          "reading": "こ"
+        },
+        {
+          "start": 27,
+          "end": 29,
+          "reading": "おとな"
+        },
+        {
+          "start": 32,
+          "end": 33,
+          "reading": "だれ"
+        },
+        {
+          "start": 35,
+          "end": 37,
+          "reading": "さんか"
+        }
+      ],
+      "sentences": [
+        {
+          "start": 0,
+          "end": 22,
+          "zhTW": "本週，鎮上的圖書館將舉辦朗讀活動。"
+        },
+        {
+          "start": 22,
+          "end": 42,
+          "zhTW": "從小孩到大人，任何人都能參加。"
+        }
+      ],
+      "translationZhTW": "本週，鎮上的圖書館將舉辦朗讀活動。從小孩到大人，任何人都能參加。"
+    },
+    {
+      "index": 1,
+      "ja": "参加は無料ですが、事前の申し込みが必要です。",
+      "furiganaSegments": [
+        {
+          "start": 0,
+          "end": 2,
+          "reading": "さんか"
+        },
+        {
+          "start": 3,
+          "end": 5,
+          "reading": "むりょう"
+        },
+        {
+          "start": 9,
+          "end": 11,
+          "reading": "じぜん"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "reading": "もう"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "reading": "こ"
+        },
+        {
+          "start": 17,
+          "end": 19,
+          "reading": "ひつよう"
+        }
+      ],
+      "sentences": [
+        {
+          "start": 0,
+          "end": 22,
+          "zhTW": "參加免費，但需要事先報名。"
+        }
+      ],
+      "translationZhTW": "參加免費，但需要事先報名。"
+    }
+  ],
+  "vocabHighlights": [
+    {
+      "term": "今週",
+      "lemma": "今週",
+      "reading": "こんしゅう",
+      "jlpt": "N5",
+      "colorToken": "jlpt-n5",
+      "paragraphIndex": 0,
+      "startOffset": 0,
+      "endOffset": 2,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞",
+          "meaning": "本週",
+          "examples": [
+            {
+              "ja": "今週は公園の桜が満開だ。",
+              "zh": "本週公園櫻花盛開。"
+            }
+          ],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞",
+          "definitionJa": "今の週。この一週間。",
+          "examplesJa": [
+            "今週は公園の桜が満開だ。"
+          ],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "図書館",
+      "lemma": "図書館",
+      "reading": "としょかん",
+      "jlpt": "N4",
+      "colorToken": "jlpt-n4",
+      "paragraphIndex": 0,
+      "startOffset": 5,
+      "endOffset": 8,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞",
+          "meaning": "圖書館",
+          "examples": [
+            {
+              "ja": "図書館で本を借ります。",
+              "zh": "在圖書館借書。"
+            }
+          ],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞",
+          "definitionJa": "本や資料を集めて、人に貸し出す施設。",
+          "examplesJa": [
+            "図書館で勉強する。"
+          ],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "参加",
+      "lemma": "参加",
+      "reading": "さんか",
+      "jlpt": "N3",
+      "colorToken": "jlpt-n3",
+      "paragraphIndex": 0,
+      "startOffset": 35,
+      "endOffset": 37,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞／可接する",
+          "meaning": "參加",
+          "examples": [
+            {
+              "ja": "誰でも参加できます。",
+              "zh": "任何人都可以參加。"
+            }
+          ],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞／可接する",
+          "definitionJa": "集まりや活動に加わること。",
+          "examplesJa": [
+            "祭りに参加する。"
+          ],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "事前",
+      "lemma": "事前",
+      "reading": "じぜん",
+      "jlpt": "N2",
+      "colorToken": "jlpt-n2",
+      "paragraphIndex": 1,
+      "startOffset": 9,
+      "endOffset": 11,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞",
+          "meaning": "事前；預先",
+          "examples": [
+            {
+              "ja": "事前に連絡してください。",
+              "zh": "請事先聯絡。"
+            }
+          ],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞",
+          "definitionJa": "物事が始まる前。",
+          "examplesJa": [
+            "事前の準備が大切だ。"
+          ],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "朗読",
+      "lemma": "朗読",
+      "reading": "ろうどく",
+      "jlpt": "N1",
+      "colorToken": "jlpt-n1",
+      "paragraphIndex": 0,
+      "startOffset": 9,
+      "endOffset": 11,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞／可接する",
+          "meaning": "朗讀",
+          "examples": [
+            {
+              "ja": "詩を朗読する。",
+              "zh": "朗讀詩。"
+            }
+          ],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞／可接する",
+          "definitionJa": "文章を声に出して読むこと。",
+          "examplesJa": [
+            "物語の朗読会に参加する。"
+          ],
+          "conjugations": {}
+        }
+      }
+    }
+  ],
+  "grammarNotes": [],
+  "summary": {
+    "zhTW": [
+      "圖書館本週舉辦朗讀活動，不分年齡都能參加。",
+      "參加免費，但需要事先報名。"
+    ],
+    "ja": [
+      "図書館で朗読イベントが開かれ、誰でも参加できる。",
+      "参加は無料だが、事前の申し込みが必要だ。"
+    ]
+  },
+  "translation": {
+    "fullZhTW": "本週，鎮上的圖書館將舉辦朗讀活動。從小孩到大人，任何人都能參加。\n參加免費，但需要事先報名。",
+    "allowSelectionTranslate": true
+  }
+}

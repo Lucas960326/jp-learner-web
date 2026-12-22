@@ -1,0 +1,73 @@
+{
+  "version": "1.0.0",
+  "generatedAt": "2026-12-22T14:05:45.993Z",
+  "mock": true,
+  "articles": [
+    {
+      "id": "demo-001",
+      "title": "図書館で電子書籍を借りる人が増えている",
+      "titleZhTW": "在圖書館借閱電子書的人正在增加",
+      "levelRange": "N5–N1（以 N4–N3 為主）",
+      "levelDistribution": {
+        "N5": 2,
+        "N4": 2,
+        "N3": 1,
+        "N2": 2,
+        "N1": 1
+      },
+      "path": "articles/demo-001.json",
+      "rev": 10,
+      "topic": "education",
+      "audioStatus": "pending",
+      "textSha256": "4008776e24c0d9a114f9698e535940911477d35faa4f283dbe5d0dce3c751bdb",
+      "updatedAt": "2026-12-20T15:05:54.440Z",
+      "overallLevel": "N4",
+      "charCount": 132,
+      "publishedAt": "2026-12-20"
+    },
+    {
+      "id": "demo-002",
+      "title": "人工知能を活用した気象予測の研究が進んでいる",
+      "titleZhTW": "運用人工智慧的氣象預測研究持續進展",
+      "levelRange": "N5–N1（以 N2–N1 為主）",
+      "levelDistribution": {
+        "N5": 1,
+        "N4": 1,
+        "N3": 1,
+        "N2": 2,
+        "N1": 3
+      },
+      "path": "articles/demo-002.json",
+      "rev": 12,
+      "topic": "science",
+      "audioStatus": "pending",
+      "textSha256": "73780650e1eac9e870fcf308aa763aacb7e9a5780639d9380c3a361284bb3851",
+      "updatedAt": "2026-12-22T12:31:22.252Z",
+      "overallLevel": "N2",
+      "charCount": 158,
+      "publishedAt": "2026-12-20"
+    },
+    {
+      "id": "demo-003",
+      "title": "図書館で朗読イベントが開かれる",
+      "titleZhTW": "圖書館將舉辦朗讀活動",
+      "levelRange": "N5–N1（導讀同步高亮示範）",
+      "levelDistribution": {
+        "N5": 1,
+        "N4": 1,
+        "N3": 1,
+        "N2": 1,
+        "N1": 1
+      },
+      "path": "articles/demo-003.json",
+      "rev": 7,
+      "topic": "culture",
+      "audioStatus": "ready",
+      "textSha256": "378d2cee4a8e81818cfb7b0d43e94607623013256900203dca85fd00f1cf8d5d",
+      "updatedAt": "2026-12-22T12:30:27.287Z",
+      "overallLevel": "N4",
+      "charCount": 64,
+      "publishedAt": "2026-12-20"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-12-23T15:50:03.778Z",
+  "generatedAt": "2026-12-28T14:37:35.844Z",
   "mock": true,
   "articles": [
     {
@@ -9,18 +9,17 @@
       "titleZhTW": "在圖書館借閱電子書的人正在增加",
       "levelRange": "N5–N1（以 N4–N3 為主）",
       "levelDistribution": {
-        "N5": 2,
-        "N4": 2,
-        "N3": 1,
-        "N2": 2,
+        "N5": 3,
+        "N4": 1,
+        "N2": 3,
         "N1": 1
       },
       "path": "articles/demo-001.json",
-      "rev": 10,
+      "rev": 11,
       "topic": "education",
       "audioStatus": "pending",
       "textSha256": "4008776e24c0d9a114f9698e535940911477d35faa4f283dbe5d0dce3c751bdb",
-      "updatedAt": "2026-12-20T15:05:54.440Z",
+      "updatedAt": "2026-12-28T13:39:40.361Z",
       "overallLevel": "N4",
       "charCount": 132,
       "publishedAt": "2026-12-20"
@@ -34,15 +33,14 @@
         "N5": 1,
         "N4": 1,
         "N3": 1,
-        "N2": 2,
-        "N1": 3
+        "N1": 5
       },
       "path": "articles/demo-002.json",
-      "rev": 12,
+      "rev": 13,
       "topic": "science",
       "audioStatus": "pending",
       "textSha256": "73780650e1eac9e870fcf308aa763aacb7e9a5780639d9380c3a361284bb3851",
-      "updatedAt": "2026-12-22T12:31:22.252Z",
+      "updatedAt": "2026-12-28T13:39:40.428Z",
       "overallLevel": "N2",
       "charCount": 158,
       "publishedAt": "2026-12-20"
@@ -53,18 +51,16 @@
       "titleZhTW": "圖書館將舉辦朗讀活動",
       "levelRange": "N5–N1（導讀同步高亮示範）",
       "levelDistribution": {
-        "N5": 1,
-        "N4": 1,
+        "N5": 2,
         "N3": 1,
-        "N2": 1,
-        "N1": 1
+        "N1": 2
       },
       "path": "articles/demo-003.json",
-      "rev": 7,
+      "rev": 8,
       "topic": "culture",
       "audioStatus": "ready",
       "textSha256": "378d2cee4a8e81818cfb7b0d43e94607623013256900203dca85fd00f1cf8d5d",
-      "updatedAt": "2026-12-22T12:30:27.287Z",
+      "updatedAt": "2026-12-28T13:39:40.450Z",
       "overallLevel": "N4",
       "charCount": 64,
       "publishedAt": "2026-12-20"
